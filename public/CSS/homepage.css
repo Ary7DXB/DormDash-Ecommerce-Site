@@ -1,0 +1,808 @@
+/* General Reset */
+body, ul, li, a, h1 {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header Styling */
+header {
+    background: #000;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 30px; /* Consistent padding for all pages */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Header Container */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1560px;
+    margin: 0 auto;
+}
+
+/* Logo Styling */
+
+/* Logo Container */
+.logo a {
+    display: flex; /* Flexbox to align logo and text */
+    align-items: center; /* Center vertically */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+}
+
+.logo a .logo-image {
+    width: 40px; /* Adjust the size of the logo */
+    height: 40px; /* Adjust the size of the logo */
+    margin-right: 5px; /* Add spacing between the logo and text */
+}
+
+.logo a:hover {
+    color: #e0dbdb; /* Optional hover effect for text */
+}
+
+.logo a .logo-image:hover {
+    transform: scale(1.1); /* Optional hover effect for the logo */
+    transition: transform 0.3s ease;
+}
+
+
+/* Navigation Menu Styling */
+.nav-menu {
+    display: flex; /* Flexbox for horizontal alignment */
+    align-items: right; /* Center items vertically */
+    gap: 20px; /* Spacing between navigation items */
+    margin: 0; /* Reset margin */
+    padding: 0; /* Reset padding */
+}
+
+.nav-link {
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+/* Dropdown Styling */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #000000;
+    color: #000000;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    min-width: 200px;
+    animation: fadeIn 0.3s ease;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block; /* Visible on hover */
+}
+
+.dropdown-content ul {
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-content ul li a {
+    color: #fffcfc;
+    padding: 10px 15px;
+    display: block;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.dropdown-content ul li a:hover {
+    background-color: #333;
+}
+
+/* Header Icons Styling */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-icon img {
+    width: 50px;
+    height: 52px;
+    transition: transform 0.3s;
+}
+
+.nav-icon img:hover {
+    transform: scale(1.5);
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .dropdown-content {
+        position: static;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        background: #000;
+        position: absolute;
+        top: 50px;
+        right: 20px;
+        padding: 20px;
+        border-radius: 5px;
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .dropdown-content {
+        position: static;
+        flex-direction: column;
+        opacity: 1;
+        visibility: visible;
+        box-shadow: none;
+    }
+}
+
+/* Media query for small screens to adjust navigation */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 24px;
+    }
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav li {
+        margin: 10px 0;
+    }
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
+        flex-direction: column;
+        transform: none;
+    }
+    .dropdown-left, .dropdown-right {
+        flex: none;
+        width: 100%;
+        margin: 0;
+    }
+    .dropdown-right {
+        flex-direction: row;
+    }
+    .dropdown-image {
+        flex: 1;
+    }
+    /* Adjust header icons position on mobile */
+    .header-icons {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+    }
+}
+
+/* Styles for the hero section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Styles for the hero video */
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+/* Styles for the hero overlay content */
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+}
+
+/* Styles for the hero overlay heading */
+.hero-overlay h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Styles for the hero overlay paragraph */
+.hero-overlay p {
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+/* Styles for the button in the hero overlay */
+.hero-overlay .btn {
+    padding: 15px 30px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* Changes the button background color when hovered */
+.hero-overlay .btn:hover {
+    background-color: #353131;
+}
+
+/* Styles for the scrolling banner section */
+.scrolling-banner {
+    background-color: #000000;
+    color: #ffffff;
+    overflow: hidden;
+    position: relative;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+/* Defines a scrolling text container with a horizontal scrolling animation */
+.scrolling-text {
+    display: flex;
+    animation: scrollText 20s linear infinite;
+}
+
+/* Styles for the text inside the scrolling text container */
+.scrolling-text p {
+    white-space: nowrap;
+    margin: 0;
+    padding-right: 50px;
+    font-size: 18px;
+}
+
+/* Keyframes for the scrolling text animation */
+@keyframes scrollText {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Styles for the image-text section with background and padding */
+.image-text-section {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+}
+
+/* Container for images and text, using flexbox for layout */
+.image-text-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Styles for the text content container */
+.text-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Styles for headings inside the text content */
+.text-content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Styles for paragraphs inside the text content */
+.text-content p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Styles for the image inside the image-text container */
+.section-image {
+    flex: 1;
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: cover;
+}
+
+/* Hover effect for section images to lift and add a shadow */
+.section-image:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Media query for small screens to adjust image-text sections */
+@media (max-width: 768px) {
+    .image-text-container {
+        flex-direction: column;
+    }
+    .section-image {
+        max-width: 100%;
+        height: auto;
+        margin: 20px 0;
+    }
+}
+
+/* Styles for the statistics section */
+.stats-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+/* Styles for the heading inside the statistics section */
+.stats-section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    position: relative;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Activates the animation to make the heading visible */
+.stats-section h2.animate {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Adds a line below the heading for decoration */
+.stats-section h2::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background-color: #000000;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+}
+
+/* Container for the individual statistics items */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Styles for individual statistic items */
+.stat-item {
+    flex: 1 1 200px;
+    margin: 20px;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Activates the animation to make the stat item visible */
+.stat-item.animate {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+}
+
+/* Styles for the number inside each stat item */
+.stat-number {
+    font-size: 48px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+/* Styles for the paragraph inside each stat item */
+.stat-item p {
+    font-size: 18px;
+}
+
+/* Styles for the email section */
+.social-section {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Placeholder for the background in the email section */
+.background-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0;
+    z-index: 1;
+}
+
+/* Styles for the email content box */
+.social-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 40px;
+    max-width: 600px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+/* Styles for the heading inside the email content */
+.social-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Styles for the paragraph inside the email content */
+.social-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+/* Styles for the email form container */
+.social-form {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+/* General styles */
+.social-media-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.social-media-content {
+    text-align: center;
+    max-width: 600px;
+    animation: fadeIn 1s ease-in;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Fades in an element from below with an opacity change */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Activates the fade-in effect to make the element visible */
+.fade-in.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slides in an element from the left */
+.slide-in-left {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: all 0.6s ease-out;
+}
+
+/* Slides in an element from the right */
+.slide-in-right {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 0.6s ease-out;
+}
+
+/* Activates the slide-in effect for both directions */
+.slide-in-left.active,
+.slide-in-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Scales up an element slightly when hovered */
+.scale-up {
+    transform: scale(0.95);
+    transition: transform 0.3s ease-out;
+}
+
+/* Enlarges the element when hovered for emphasis */
+.scale-up:hover {
+    transform: scale(1.05);
+}
+
+/* Applies a fade-in-up animation to a hero overlay */
+.hero-overlay {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Featured Products Section */
+#featured-products {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#featured-products .featured-products-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+#featured-products .featured-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#featured-products .product-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s;
+    text-decoration: none;
+    color: inherit;
+}
+
+#featured-products .product-card:hover {
+    transform: scale(1.05);
+}
+
+#featured-products .product-card img {
+    width: 100%;
+    height: auto;
+}
+
+#featured-products .product-card .product-details {
+    padding: 15px;
+}
+
+#featured-products .product-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+#featured-products .product-card p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+#featured-products .product-card .price {
+    color: #007bff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+
+/* Defines the fadeInUp animation from below */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 30px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Hover effect for interactive elements */
+nav a {
+    transition: transform 0.3s ease;
+}
+
+/* Moves navigation links slightly upwards when hovered */
+nav a:hover {
+    transform: translateY(-2px);
+}
+
+/* Defines a floating animation effect for elements */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Styles for the footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 20px 20px;
+}
+
+/* Container for the footer columns */
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Styles for each footer column */
+.footer-column {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+/* Styles for footer headings */
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Styles for footer lists */
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Styles for footer list items */
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+/* Styles for footer links */
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hover effect for footer links */
+.footer-column ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Styles for the social media icons in the footer */
+.social-media-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Styles for the social media images */
+.social-media-icons img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s;
+}
+
+
+
+/* Hover effect for social media icons */
+.social-media-icons img:hover {
+    filter: brightness(0.8) invert(0.8);
+}
+
+/* Footer bottom section */
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Styles for the footer paragraph */
+.footer-bottom p {
+    margin: 0;
+    font-size: 16px;
+    color: #fff;
+}
+
+/* Media query for footer on small screens */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-column {
+        flex: none;
+        width: 100%;
+        text-align: center;
+    }
+    .social-media-icons {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="/CSS/product-details.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <div id="toast-container"></div>
+</head>
+<body>
+<header class="site-header">
+    <div class="header-container">
+        <!-- Logo Section -->
+        <div class="logo">
+            <a href="/">
+                <img src="/Images&Videos/file.png" class="logo-image">
+                Dorm Dash
+            </a>
+        </div>
+
+         <a href="/ProductHome" class="back-to-products">Back to Products</a>
+
+         <!-- Header Icons -->
+        <div class="header-icons">
+    <a href="/Cart" class="nav-icon cart-icon-container">
+        <img src="/Images&Videos/cart-icon.png" alt="Cart" class="cart-icon">
+        <div class="cart-count-badge">0</div> <!-- Stylish Badge -->
+    </a>
+    <a href="/Account" class="nav-icon">
+        <img src="/Images&Videos/account.png" alt="Account">
+    </a>
+</div>
+
+
+</header>
+    <main class="product-page">
+        <div class="product-container">
+            <!-- Product Images -->
+            <div class="product-images">
+                <img id="product-image" src="" alt="Product Image" class="main-image">
+                <div class="image-thumbnails">
+                    <img src="" alt="Thumbnail" class="thumbnail" id="thumbnail-1">
+                    <img src="" alt="Thumbnail" class="thumbnail" id="thumbnail-2">
+                    <img src="" alt="Thumbnail" class="thumbnail" id="thumbnail-3">
+                </div>
+            </div>
+            
+
+            <!-- Product Info -->
+            <div class="product-info">
+                <h1 id="product-name"></h1>
+                <p id="product-description" class="product-description"></p>
+                <p><strong>Price:</strong> <span id="product-price" class="product-price"></span></p>
+                <p><strong>Rating:</strong> <span id="product-rating" class="product-rating"></span></p>
+                <p><strong>Estimated Delivery:</strong> <span id="product-delivery" class="product-delivery"></span></p>
+                <button id="add-to-cart" class="btn primary-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <section id="related-products" class="related-products">
+            <h2>You may also like</h2>
+            <div class="related-products-container">
+                <!-- Related product items will be dynamically added here -->
+            </div>
+        </section>
+    </main>
+    
+    <script src="JavaScript/product-details.js"></script>
+    
+</body>
+</html>

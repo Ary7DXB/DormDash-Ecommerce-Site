@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/CSS/ProductHome.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header id="main-header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="Homepage.html">
+                    <img src="/Images&Videos/file.png" alt="DormDash Logo" class="logo-image"> DormDash </a>
+            </div>
+            <!-- Navigation Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li>
+                        <a href="/" class="nav-link active">Home</a>
+                    </li>
+                    <li>
+                        <a href="/OurMission" class="nav-link">Our Mission</a>
+                    </li>
+                    <li>
+                        <a href="/ProductHome" class="nav-link">Products</a>
+                    </li>
+                    <li>
+                        <a href="/ContactUs" class="nav-link">Contact Us</a>
+                    </li>
+                    <li>
+                        <a href="/Login" class="nav-link">Log In</a>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Header Icons -->
+             <div class="header-icons">
+                <a href="/Cart" class="nav-icon">
+                    <img src="/Images&Videos/cart-icon.png" alt="Cart">
+                </a>
+    
+                <a href="/Account" class="nav-icon">
+                    <img src="/Images&Videos/account.png" alt="Account">
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    
+    <!-- Search and Filters -->
+    <section id="home" class="home-section">
+        <div class="banner">
+            <h2>Welcome to the University Essentials</h2>
+            <p>Explore our amazing categories and find the perfect items for your academic success!</p>
+            <input type="text" id="search-bar" placeholder="Search for products..." class="search-bar">
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+            </select>
+            <select id="price-filter">
+                <option value="all">All Prices</option>
+                <option value="low">Below AED 100</option>
+                <option value="medium">AED 100 - AED 1000</option>
+                <option value="high">Above AED 1000</option>
+            </select>
+            <select id="rating-filter">
+                <option value="all">All Ratings</option>
+                <option value="4">4 and above</option>
+                <option value="4.5">4.5 and above</option>
+                <option value="5">5 only</option>
+            </select>
+            <button id="reset-filters" class="reset-button">Reset Filters</button>
+        </div>
+    </section>
+
+    <!-- Container -->
+    <div class="container">
+        <aside class="sidebar">
+            <ul id="categories"></ul>
+        </aside>
+        <main class="main-content"></main>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="hidden">
+        <div class="spinner"></div>
+    </div>
+
+ <!-- Footer Section -->
+    
+    <footer>
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 DormDash - Study Harder, Shop Smarter, Save More</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/JavaScript/ProductScripts.js"></script>
+</body>
+</html>

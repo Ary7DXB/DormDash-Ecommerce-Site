@@ -1,0 +1,603 @@
+/* General Reset */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9; /* Soft gray background */
+    color: #333;
+}
+
+/* Toast Container */
+#toast-container {
+    position: fixed;
+    top: 20px; /* Position at the top */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%); /* Center align */
+    z-index: 9999; /* Ensure it appears above other elements */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Spacing between multiple toasts */
+}
+
+/* Toast Styles */
+.toast {
+    background-color: #10b98f; /* Black background */
+    color: #fff; /* White text */
+    padding: 25px 35px; /* Larger padding for a bigger appearance */
+    border-radius: 10px; /* Slightly larger border radius */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+    font-size: 1.2rem; /* Increased font size */
+    font-weight: bold; /* Bold text */
+    max-width: 600px; /* Wider notification box */
+    animation: slideIn 0.4s ease-out, fadeOut 0.4s ease-in 3.2s;
+    text-align: center; /* Center align text */
+    position: relative;
+}
+
+/* Close Button for Toast */
+.toast .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Toast Slide-In Animation */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px); /* Slide down */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Toast Fade-Out Animation */
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+
+
+/* Header Styles */
+header {
+    background: #000; /* Black background */
+    color: #fff; /* White text */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 30px; /* Consistent padding */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Space between logo and nav */
+    align-items: center;
+    max-width: 1560px;
+    margin: 0 auto;
+}
+
+/* Logo Styles */
+.logo a {
+    display: flex; /* Align logo and text horizontally */
+    align-items: center; /* Center logo and text vertically */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* White text */
+}
+
+.logo a .logo-image {
+    width: 40px;
+    height: 40px;
+    margin-right: 5px; /* Spacing between logo and text */
+}
+
+.logo a:hover {
+    color: #e0dbdb; /* Subtle hover effect */
+}
+
+.logo a .logo-image:hover {
+    transform: scale(1.1); /* Scale up the logo slightly */
+    transition: transform 0.3s ease;
+}
+
+/* Cart Icon Container */
+.cart-icon-container {
+    position: relative; /* Position relative for badge placement */
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+}
+
+/* Cart Icon */
+.cart-icon {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cart-count-badge {
+    position: absolute; /* Ensures positioning relative to the cart icon container */
+    top: -8px; /* Adjust vertically */
+    right: -8px; /* Adjust horizontally */
+    background-color: #ff4d4f; /* Red background */
+    color: #fff; /* White text */
+    font-size: 12px; /* Font size for the number */
+    font-weight: bold; /* Make the number bold */
+    border-radius: 50%; /* Make the badge round */
+    width: 18px; /* Smaller width */
+    height: 18px; /* Smaller height */
+    line-height: 18px; /* Matches height for vertical centering */
+    text-align: center; /* Centers the text horizontally */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Add a slight shadow for a polished look */
+    display: inline-block; /* Keep its own layout without flex */
+}
+
+/* Hover Effect on Cart Icon */
+.cart-icon-container:hover .cart-icon {
+    transform: scale(1.1); /* Slight enlarge on hover */
+    transition: transform 0.3s ease-in-out;
+}
+
+.cart-count-badge {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cart-count-badge.added {
+    transform: scale(1.3); /* Briefly enlarge */
+    opacity: 0.8;
+}
+
+
+
+/* Navigation Menu Styles */
+.nav-menu {
+    display: flex; /* Horizontal alignment */
+    gap: 20px; /* Space between menu items */
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Remove bullets/circles from list items */
+}
+
+.nav-link {
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    text-transform: uppercase; /* Capitalized text */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #333; /* Dark hover background */
+    border-radius: 5px; /* Rounded hover effect */
+}
+
+/* Header Icons */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-icon img {
+    width: 50px;
+    height: 52px;
+    transition: transform 0.3s;
+}
+
+.nav-icon img:hover {
+    transform: scale(1.5); /* Enlarge icon on hover */
+}
+
+/* Remove List Style */
+ul {
+    list-style: none; /* Ensure no list bullets appear */
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin: 0; /* Remove any default spacing */
+    padding: 0; /* Remove any default spacing */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Reset Cart Button */
+.reset-cart-btn {
+    display: block;
+    width: 100%; /* Full width for consistency */
+    padding: 12px; /* Spacing for a large clickable area */
+    font-size: 1rem; /* Readable font size */
+    font-weight: bold; /* Emphasized text */
+    background-color: #000000; /* Red to indicate a reset/destructive action */
+    color: #fff; /* White text for contrast */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor for interactivity */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover and click effects */
+    margin-top: 20px; /* Space from other elements */
+    text-align: center;
+}
+
+/* Hover and Active State */
+.reset-cart-btn:hover {
+    background-color: #292727; /* Slightly darker red on hover */
+    transform: translateY(-2px); /* Subtle "lift" effect */
+}
+
+.reset-cart-btn:active {
+    background-color: #000000; /* Even darker red on click */
+    transform: translateY(0); /* Reset the "lift" */
+}
+
+/* Alignment for Desktop and Mobile */
+@media (max-width: 768px) {
+    .reset-cart-btn {
+        width: auto; /* Adaptive width for smaller screens */
+        margin-top: 10px; /* Reduce spacing */
+    }
+}
+
+/* Ensure consistent height for the cart container */
+.cart-container {
+    min-height: 200px; /* Set a minimum height */
+    position: relative; /* Ensure child elements like 'empty cart' messages are positioned correctly */
+}
+
+/* Empty cart message */
+.empty-cart-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #777;
+    position: absolute; /* Keep the message centered in the container */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Avoid banner shifting on reset */
+.cart-section {
+    min-height: 500px; /* Ensure overall cart section height remains consistent */
+}
+
+
+/* Cart Section */
+.cart-section {
+    flex: 1;
+    max-width: 1000px; /* Center content within a fixed width */
+    margin: 160px auto 40px auto; /* Space from the top (header) and bottom (footer) */
+    padding: 20px;
+    background-color: #fff; /* White background for clarity */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2:1 layout for table and summary */
+    gap: 30px; /* Space between the table and summary */
+}
+
+/* Cart Section */
+.cart-section {
+    flex: 1;
+    max-width: 1100px;
+    margin: 140px auto 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2:1 layout for table and summary */
+    gap: 30px;
+    align-items: start;
+}
+
+/* Cart Heading */
+.cart-section h1 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Arial', serif;
+    color: #000000;
+    grid-column: 1 / -1;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eaeaea;
+    margin-bottom: 20px;
+}
+
+/* Free Returns Section */
+.free-returns {
+    background-color: #fff7e6; /* Light yellow background */
+    border: 1px solid #ffdab9; /* Subtle peach border */
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.free-returns img {
+    width: 25px;
+    height: 25px;
+}
+
+.free-returns span {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Cart Table */
+.cart-container {
+    overflow-x: auto;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.cart-table th {
+    background-color: #000000;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: none;
+    text-transform: uppercase;
+}
+
+.cart-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.cart-item-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.cart-item-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-item-info div {
+    flex: 1;
+}
+
+/* Remove Button */
+.cart-table td button {
+    background-color: transparent;
+    border: none;
+    color: #d4353b;
+    cursor: pointer;
+    font-size: 50px;
+    transition: color 0.3s ease;
+}
+
+.cart-table td button:hover {
+    color: #ff4d4f;
+}
+
+/* Promo Code Section */
+.promo-section {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.promo-section input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.promo-section button {
+    padding: 10px 15px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.promo-section button:hover {
+    background-color: #000000;
+}
+
+/* Cart Summary */
+.cart-summary {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cart-summary h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.cart-summary p {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.cart-summary span {
+    font-weight: bold;
+    color: #000000;
+}
+
+.checkout-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.checkout-btn:hover {
+    background-color: #3f4144;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .cart-section {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        margin-top: 20px;
+    }
+
+    .cart-table th,
+    .cart-table td {
+        font-size: 0.8rem;
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    margin-top: auto;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow above footer */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-column {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.footer-column ul {
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-column ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cart-section {
+        grid-template-columns: 1fr; /* Stack table and summary vertically */
+    }
+
+    .cart-summary {
+        margin-top: 20px; /* Add spacing below the table */
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,368 @@
+/* General Styles */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff; /* Pure white background */
+    color: #333333; /* Neutral gray for text */
+    margin: 0;
+    padding: 0;
+}
+
+/* Toast Container */
+#toast-container {
+    position: fixed;
+    top: 20px; /* Position at the top */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%); /* Adjust for center alignment */
+    z-index: 1100; /* Higher than the navigation bar (assuming navbar z-index is 1000) */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between multiple toasts */
+    pointer-events: none; /* Prevent mouse interaction */
+}
+
+/* Toast Notification */
+.toast {
+    background-color: #10b98f; /* Blue background */
+    color: #fff; /* White text */
+    padding: 20px 30px; /* Larger padding for a bigger appearance */
+    border-radius: 10px; /* Slightly larger border radius */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+    font-size: 1.1rem; /* Increased font size */
+    font-weight: bold; /* Bold text */
+    animation: fadeInOut 3s ease forwards; /* Fade in and out animation */
+    opacity: 0;
+    pointer-events: all; /* Allow clicking on toast if necessary */
+    max-width: 400px; /* Wider notification box */
+    text-align: center; /* Center text */
+    line-height: 1.5; /* Better text spacing */
+}
+
+
+/* Toast Animation */
+@keyframes fadeInOut {
+    0% {
+        transform: translateY(-20px); /* Slide down */
+        opacity: 0;
+    }
+    20% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-20px); /* Slide up */
+        opacity: 0;
+    }
+}
+
+
+
+.site-header {
+    background: #000; /* Black background */
+    color: #fff; /* White text */
+    position: fixed; /* Sticks to the top */
+    width: 100%; /* Full-width header */
+    top: 0;
+    z-index: 1000; /* Stays above all elements */
+    padding: 15px 30px; /* Consistent padding */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Add shadow for depth */
+}
+
+.site-header .header-container {
+    display: flex;
+    justify-content: space-between; /* Space between logo and menu */
+    align-items: center;
+    max-width: 1590px; /* Centered content */
+    margin: 0 auto;
+}
+
+.logo a {
+    display: flex; /* Align logo and text */
+    align-items: center; /* Center vertically */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+}
+
+.logo a .logo-image {
+    width: 40px; /* Adjust size of logo */
+    height: 40px;
+    margin-right: 5px; /* Space between logo and text */
+}
+
+.logo a:hover {
+    color: #e0dbdb; /* Hover effect for text */
+}
+
+.logo a .logo-image:hover {
+    transform: scale(1.1); /* Subtle hover animation */
+    transition: transform 0.3s ease;
+}
+
+.nav-menu {
+    display: flex; /* Align navigation items horizontally */
+    align-items: center; /* Center items vertically */
+    gap: 20px; /* Space between links */
+    margin: 0; /* Reset margin */
+    padding: 0; /* Reset padding */
+}
+
+.nav-link {
+    color: #fff; /* White text */
+    font-size: 1.1rem; /* Slightly larger text */
+    padding: 10px 15px; /* Spacing inside links */
+    text-transform: uppercase; /* Capitalized text */
+    transition: color 0.3s, background-color 0.3s; /* Smooth transitions */
+}
+
+.nav-link:hover {
+    background-color: #333; /* Dark background on hover */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Space between icons */
+}
+
+.nav-icon img {
+    width: 49.5px; /* Icon size */
+    height: 51.5px;
+    transition: transform 0.3s; /* Smooth animation */
+}
+
+.nav-icon img:hover {
+    transform: scale(1.5); /* Enlarge on hover */
+}
+/* Cart Icon Container */
+.cart-icon-container {
+    position: relative; /* Position relative for badge placement */
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+}
+
+/* Cart Icon */
+.cart-icon {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cart-count-badge {
+    position: absolute; /* Ensures positioning relative to the cart icon container */
+    top: -10px; /* Adjust vertically */
+    right: -10px; /* Adjust horizontally */
+    background-color: #ff4d4f; /* Red background */
+    color: #fff; /* White text */
+    font-size: 12px; /* Font size for the number */
+    font-weight: bold; /* Make the number bold */
+    border-radius: 50%; /* Make the badge round */
+    width: 20px; /* Fixed width */
+    height: 20px; /* Fixed height */
+    display: flex; /* Use flexbox for centering */
+    align-items: center; /* Vertically center the text */
+    justify-content: center; /* Horizontally center the text */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Add a slight shadow for a polished look */
+}
+
+/* Hover Effect on Cart Icon */
+.cart-icon-container:hover .cart-icon {
+    transform: scale(1.1); /* Slight enlarge on hover */
+    transition: transform 0.3s ease-in-out;
+}
+
+.cart-count-badge {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cart-count-badge.added {
+    transform: scale(1.3); /* Briefly enlarge */
+    opacity: 0.8;
+}
+
+
+/* Product Page */
+.product-page {
+    max-width: 1400px;
+    margin: calc(100px + 20px) auto 20px auto; /* 100px for navigation height and 20px extra spacing */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* Product Container */
+.product-container {
+    display: flex;
+    gap: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Images */
+.product-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product-images .main-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product-images .image-thumbnails {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.product-images .thumbnail {
+    width: 80px;
+    height: auto;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.product-images .thumbnail:hover {
+    transform: scale(1.1);
+}
+
+/* Product Info */
+.product-info {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product-info h1 {
+    font-size: 2.4em;
+    font-weight: 500;
+    color: #000000; /* Black for titles */
+}
+
+.product-info .product-description {
+    font-size: 1.2em;
+    color: #555555; /* Neutral gray for descriptions */
+    line-height: 1.6;
+}
+
+.product-info .product-price {
+    font-size: 1.8em;
+    color: #ff4655; /* Bold red for pricing */
+    font-weight: bold;
+}
+
+.product-info .btn {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #000000; /* Black button */
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #333333; /* Darker gray hover effect */
+}
+
+.secondary-btn {
+    background-color: #f0f0f0; /* Light gray for secondary actions */
+    color: #333333;
+}
+
+.secondary-btn:hover {
+    background-color: #e0e0e0;
+}
+.back-to-products {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+
+/* Related Products */
+.related-products {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.related-products h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.related-products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.related-product {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.related-product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.related-product img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+.related-product h3 {
+    font-size: 1.2em;
+    color: #333333;
+    margin: 10px 0;
+}
+
+.related-product .price {
+    font-size: 1.4em;
+    color: #ff4655;
+}
+
+.related-product .rating {
+    font-size: 1em;
+    color: #777777;
+}
+
+.related-product-link {
+    text-decoration: none;
+    color: inherit; /* Retain the original text color */
+}
+
+.related-product-link:hover {
+    text-decoration: none;
+    transform: scale(1.02); /* Slight zoom on hover */
+}
+
+
+

@@ -1,0 +1,337 @@
+/* General Reset */
+body, ul, li, a, h1 {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header Styling */
+header {
+    background: #000;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 30px; /* Consistent padding for all pages */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Header Container */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1590px;
+    margin: 0 auto;
+}
+
+/* Logo Styling */
+
+/* Logo Container */
+.logo a {
+    display: flex; /* Flexbox to align logo and text */
+    align-items: center; /* Center vertically */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+}
+
+.logo a .logo-image {
+    width: 40px; /* Adjust the size of the logo */
+    height: 40px; /* Adjust the size of the logo */
+    margin-right: 5px; /* Add spacing between the logo and text */
+}
+
+.logo a:hover {
+    color: #e0dbdb; /* Optional hover effect for text */
+}
+
+.logo a .logo-image:hover {
+    transform: scale(1.1); /* Optional hover effect for the logo */
+    transition: transform 0.3s ease;
+}
+
+
+/* Navigation Menu Styling */
+.nav-menu {
+    display: flex; /* Flexbox for horizontal alignment */
+    align-items: right; /* Center items vertically */
+    gap: 20px; /* Spacing between navigation items */
+    margin: 0; /* Reset margin */
+    padding: 0; /* Reset padding */
+}
+
+.nav-link {
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+/* Dropdown Styling */
+.dropdown {
+    position: relative; /* Relative positioning for dropdown content */
+}
+
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute; /* Positioned relative to the dropdown */
+    top: 100%; /* Aligns the dropdown below the menu item */
+    left: 0; /* Aligns dropdown to the left */
+    background: #000; /* Black dropdown background */
+    color: #fff; /* White text color */
+    padding: 10px; /* Padding inside the dropdown */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Dropdown shadow */
+    z-index: 1000; /* Above other elements */
+    min-width: 200px; /* Minimum width for dropdown */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block; /* Show dropdown on hover */
+}
+
+.dropdown-content ul {
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+
+}
+
+.dropdown-content ul li a {
+    color: #fff; /* White text color */
+    padding: 10px 15px; /* Padding for clickable area */
+    display: block; /* Block display for dropdown items */
+    font-size: 0.9rem; /* Slightly smaller font size */
+    transition: background-color 0.2s; /* Smooth hover effect */
+}
+
+.dropdown-content ul li a:hover {
+    background-color: #333; /* Darker background on hover */
+}
+
+/* Header Icons Styling */
+.header-icons {
+    display: flex; /* Flexbox for alignment */
+    align-items: center; /* Align items vertically */
+    gap: 25px; /* Space between icons */
+}
+
+.nav-icon img {
+    width: 50px; /* Uniform icon width */
+    height: 52px; /* Uniform icon height */
+    transition: transform 0.3s; /* Smooth hover scaling */
+}
+
+.nav-icon img:hover {
+    transform: scale(1.5); /* Slight zoom on hover */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.login-container {
+    background-color: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.login-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.login-header p {
+    font-size: 16px;
+    color: #666666;
+}
+
+.form-group {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 92%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.login-btn {
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+.forgot-password {
+    display: block;
+    text-align: center;
+    margin-top: 16px;
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 14px;
+    color: #777777;
+}
+
+/* Footer Section Styling */
+footer {
+    background-color: #333; /* Dark background for footer */
+    color: #fff; /* White text color */
+    padding: 40px 20px 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Footer Container */
+.footer-container {
+    display: flex; /* Flex layout for footer columns */
+    flex-wrap: wrap; /* Wrap columns on smaller screens */
+    justify-content: space-between;
+    max-width: 1200px; /* Center-align within a maximum width */
+    margin: 0 auto;
+}
+
+/* Footer Column Styling */
+.footer-column {
+    flex: 1 1 200px; /* Columns adjust based on available space */
+    margin: 10px; /* Space around columns */
+}
+
+/* Footer Column Headings */
+.footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Footer Links */
+.footer-column ul {
+    list-style: none; /* Remove bullet points */
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff; /* Link color */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ddd; /* Lighter color on hover */
+    text-decoration: underline; /* Optional hover effect */
+}
+
+/* Social Media Icons */
+.social-media-icons {
+    display: flex;
+    gap: 15px; /* Space between icons */
+    align-items: center;
+}
+
+.social-media-icons img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1); /* White icon color */
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.social-media-icons img:hover {
+    transform: scale(1.1); /* Slight zoom on hover */
+    filter: brightness(0.8); /* Dim the brightness on hover */
+}
+
+/* Footer Bottom Section */
+.footer-bottom {
+    text-align: center; /* Center-align the text */
+    margin-top: 20px;
+    font-size: 13px; /* Slightly smaller font size */
+    color: #ccc; /* Lighter text color */
+}
+
+/* Responsive Design for Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stack columns vertically */
+        align-items: center;
+    }
+    .footer-column {
+        flex: none; /* Ensure columns don’t shrink */
+        width: 100%; /* Full-width for each column */
+        text-align: center;
+    }
+    .social-media-icons {
+        justify-content: center; /* Center icons */
+    }
+}
+

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="/CSS/Cart.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <div id="toast-container"></div>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header id="main-header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="/">
+                    <img src="/Images&Videos/file.png" alt="DormDash Logo" class="logo-image"> DormDash 
+                </a>
+            </div>
+            <!-- Navigation Menu -->
+            <nav>
+                <ul class="nav-menu">
+                    <li>
+                        <a href="/" class="nav-link active">Home</a>
+                    </li>
+                    <li>
+                        <a href="/OurMission" class="nav-link">Our Mission</a>
+                    </li>
+                    <li>
+                        <a href="/ProductHome" class="nav-link">Products</a>
+                    </li>
+                    <li>
+                        <a href="/ContactUs" class="nav-link">Contact Us</a>
+                    </li>
+                    <li>
+                        <a href="/Login" class="nav-link">Log In</a>
+                    </li>
+                </ul>
+            </nav>
+            <!-- Header Icons -->
+            <div class="header-icons">
+    <a href="/Cart" class="nav-icon cart-icon-container">
+        <img src="/Images&Videos/cart-icon.png" alt="Cart">
+        <div class="cart-count-badge" style="display: none;">0</div>
+    </a>
+    <a href="/Account" class="nav-icon">
+        <img src="/Images&Videos/account.png" alt="Account">
+    </a>
+</div>
+
+                </a>
+            </div>
+        </div>
+    </header>
+    <div id="toast-container"></div>
+<main class="cart-section">
+    <h1>My Shopping Cart</h1>
+
+    <!-- Left Section: Cart Table -->
+    <div>
+        <div class="free-returns">
+            <img src="/Images&Videos/return.png" alt="Returns">
+            <span>FREE Delivery</span> For all University Students in Dubai!
+        </div>
+
+        
+
+        <div class="cart-container">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    <!-- Dynamic Cart Items Will Be Added Here -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Reset Cart Section -->
+        <div class="reset-cart">
+            <button id="reset-cart-btn" class="reset-cart-btn">Reset Cart</button>
+        </div>
+
+        <div class="promo-section">
+            <h3 class="promo-title">GPA Discount System</h3>
+            <p class="promo-description">Enter your GPA to receive a discount: </p>
+             <input type="text" placeholder="Enter GPA (e.g., 3.8)" class="promo-input" id="gpa-input"/>
+             <button id="apply-gpa-discount-btn" class="promo-btn">Apply Discount</button>
+             <p id="promo-feedback" class="promo-feedback"></p></div>
+
+        </div>
+    </div>
+
+    <!-- Right Section: Cart Summary -->
+    <div class="cart-summary">
+        <h2>Order Summary</h2>
+        <p><strong>Subtotal:</strong> <span id="subtotal">AED 0.00</span></p>
+        <p><strong>Order Total:</strong> <span id="order-total">AED 0.00</span></p>
+        <form action="/Checkout" method="GET">
+            <button class="checkout-btn">Continue to Checkout</button>
+        </form>
+    </div>
+</main>
+    <script src="/JavaScript/cart.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,437 @@
+/* General Reset */
+body, ul, li, a, h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header Styling */
+header {
+    background: #000;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 30px; /* Consistent padding for all pages */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Header Container */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1560px;
+    margin: 0 auto;
+}
+
+/* Logo Styling */
+.logo a {
+    display: flex; /* Flexbox to align logo and text */
+    align-items: center; /* Center vertically */
+    text-decoration: none; /* Remove underline */
+    color: #fff; /* Text color */
+}
+
+.logo a .logo-image {
+    width: 40px; /* Adjust the size of the logo */
+    height: 40px; /* Adjust the size of the logo */
+    margin-right: 5px; /* Add spacing between the logo and text */
+}
+
+.logo a:hover {
+    color: #e0dbdb; /* Optional hover effect for text */
+}
+
+.logo a .logo-image:hover {
+    transform: scale(1.1); /* Optional hover effect for the logo */
+    transition: transform 0.3s ease;
+}
+
+/* Navigation Menu Styling */
+.nav-menu {
+    display: flex; /* Flexbox for horizontal alignment */
+    align-items: center; /* Center items vertically */
+    gap: 20px; /* Spacing between navigation items */
+    margin: 0; /* Reset margin */
+    padding: 0; /* Reset padding */
+}
+
+.nav-link {
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    text-transform: uppercase;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.nav-link.active {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    background-color: #333;
+    border-radius: 5px;
+}
+
+/* Dropdown Styling */
+.dropdown-content {
+    display: none; /* Hidden by default */
+    position: absolute;
+    background: #000; /* Black background */
+    color: #fff; /* White text color */
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Optional shadow for better appearance */
+    z-index: 1000;
+    min-width: 200px;
+    animation: fadeIn 0.3s ease;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block; /* Visible on hover */
+}
+
+.dropdown-content ul {
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-content ul li a {
+    color: #fff; /* White text color */
+    padding: 10px 15px;
+    display: block;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+    text-decoration: none; /* Remove underline */
+}
+
+.dropdown-content ul li a:hover {
+    background-color: #333; /* Slightly lighter black on hover */
+}
+
+/* Header Icons Styling */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-icon img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.nav-icon img:hover {
+    transform: scale(1.5);
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mission Banner */
+.mission-banner {
+    background-color: #ccc; /* Grey fallback background */
+    position: relative;
+    color: #fff;
+    padding: 150px 20px 100px 20px; /* Top padding increased to accommodate fixed header */
+    text-align: center;
+    margin-top: 80px; /* To offset the fixed header */
+}
+
+/* Placeholder Image Styling */
+.banner-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.banner-image .placeholder-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the banner area */
+    opacity: 0.3; /* Adjust opacity as needed */
+}
+
+/* Overlay for better text readability */
+.mission-banner::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+    z-index: 1;
+}
+
+/* Ensure banner content is above the overlay */
+.banner-content {
+    position: relative;
+    z-index: 2;
+}
+
+.banner-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 24px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Mission Statements */
+.mission-statements {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.statement-card {
+    background-color: #f0f0f0;
+    width: 300px;
+    margin: 20px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.statement-card i {
+    font-size: 40px;
+    color: #3300ff;
+    margin-bottom: 15px;
+}
+
+.statement-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.statement-card p {
+    font-size: 16px;
+    color: #555;
+}
+
+.statement-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* About Us Section */
+.about-us {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: cover;
+}
+
+.about-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Our Commitment Section */
+.our-commitment {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.commitment-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.commitment-container h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.commitment-container p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.commitment-list {
+    list-style: none;
+    padding: 0;
+}
+
+.commitment-list li {
+    font-size: 18px;
+    margin: 10px 0;
+    position: relative;
+    padding-left: 30px;
+    color: #333;
+}
+
+.commitment-list li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #3300ff;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 20px 20px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #ccc;
+}
+
+.social-media-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mission-statements {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .banner-content h2 {
+        font-size: 32px;
+    }
+
+    .banner-content p {
+        font-size: 18px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu .dropdown-content {
+        position: relative;
+    }
+
+    .header-icons {
+        margin-top: 10px;
+    }
+
+    .mission-banner {
+        padding: 100px 10px 70px 10px;
+    }
+}

@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f1f1;
+  }
+  
+  /* Header */
+  .header {
+    background-color: #232f3e;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header .logo img {
+    max-height: 30px;
+  }
+  
+  .header .help-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  
+  /* Confirmation Container */
+  .confirmation-container {
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    border: 1px solid #d5d9d9;
+    border-radius: 4px;
+  }
+  
+  /* Confirmation Message */
+  .confirmation-message {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .confirmation-message img {
+    max-width: 50px;
+  }
+  
+  .confirmation-message h1 {
+    font-size: 24px;
+    color: #111111;
+    margin: 20px 0 10px;
+  }
+  
+  .confirmation-message p {
+    font-size: 16px;
+    color: #555555;
+  }
+  
+  /* Order Summary */
+  .order-summary h2 {
+    font-size: 20px;
+    color: #111111;
+    border-bottom: 1px solid #e7e7e7;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .order-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+  
+  .order-details p,
+  .delivery-details p {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.5;
+  }
+  
+  .delivery-details h3 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 10px;
+  }
+  
+  /* Items */
+  .items h3 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 20px;
+  }
+  
+  .item {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e7e7e7;
+    padding-bottom: 20px;
+  }
+  
+  .item img {
+    max-width: 100px;
+    margin-right: 20px;
+  }
+  
+  .item-details p {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.5;
+  }
+  
+  .item-details a {
+    color: #0066c0;
+    text-decoration: none;
+  }
+  
+  .item-details a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Order Total */
+  .order-total {
+    text-align: right;
+    margin-top: 20px;
+  }
+  
+  .order-total p {
+    font-size: 18px;
+    color: #111111;
+  }
+  
+  /* Actions */
+  .actions {
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .actions .button {
+    background-color: #ffa41c;
+    color: #111111;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+  
+  .actions .button:hover {
+    background-color: #ff8f00;
+  }
+  
+  .actions .link {
+    color: #0066c0;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .actions .link:hover {
+    text-decoration: underline;
+  }
+  
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    color: #555555;
+    font-size: 14px;
+  }
+    
